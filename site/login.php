@@ -7,7 +7,7 @@
     <title>Document</title>
 </head>
 <body>  
-    <h1>Bem vindo ao site</h1>
+    <h1>Login</h1>
     <form action="loginOk.php" method="POST">
         <div>
             <label for="email">Email:</label>

@@ -8,7 +8,7 @@
 
 <body>
     <h1>Inserir Usuário</h1>
-    <form action="inserirOk.php" method="post">
+    <form action="inserirOk.php" method="post" enctype="multipart/form-data">
         <div>
             <label for="nome">Nome:</label>
             <input type="text" name="nome" id="nome" required>
@@ -22,6 +22,11 @@
         <div>
             <label for="senha">Senha:</label>
             <input type="password" name="senha" id="senha" required>
+        </div>
+        <br><br>
+        <div>
+            <label for="imagem">Foto:</label>
+            <input type="file" name="imagem" id="imagem" required>
         </div>
         <br><br>
         <div>

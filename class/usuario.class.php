@@ -6,6 +6,8 @@ class usuario {
     private $email;
     private $senha;
 
+    private $imagem;
+
     public function setUniversal($variavel, $valor) {
         $this->$variavel = $valor;
     }

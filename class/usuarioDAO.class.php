@@ -17,6 +17,7 @@
             $sql->bindValue(":nome", $usuario->getUniversal('nome'));
             $sql->bindValue(":email", $usuario->getUniversal('email'));
             $sql->bindValue(":senha", $usuario->getUniversal('senha'));
+            $sql->bindValue(":imagem", $usuario->getUniversal('imagem'));
             return $sql->execute();
         }
 
